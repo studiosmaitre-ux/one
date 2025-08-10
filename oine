@@ -1,0 +1,125 @@
+import React from 'react';
+
+export default function MaitreHomepage() {
+  return (
+    <div className="min-h-screen bg-white text-gray-900 antialiased">
+      {/* Top bar with RHUDE-style navigation */}
+      <div className="border-b py-3 px-6 flex items-center justify-between text-sm">
+        <div className="hidden md:flex gap-6">
+          <button className="hover:underline">New Arrivals</button>
+          <button className="hover:underline">Men</button>
+          <button className="hover:underline">Women</button>
+          <button className="hover:underline">Collections</button>
+        </div>
+        <div className="font-bold text-lg tracking-wide">MAITRE</div>
+        <div className="flex items-center gap-4">
+          <button>Search</button>
+          <button>Account</button>
+          <button>Cart (0)</button>
+        </div>
+      </div>
+
+      {/* Hero Section */}
+      <header className="relative overflow-hidden">
+        <div className="relative">
+          <img src="/images/maitre-hero.jpg" alt="Maitre Hero" className="w-full h-[500px] object-cover" />
+          <div className="absolute inset-0 bg-black bg-opacity-30 flex flex-col justify-center items-center text-center text-white px-4">
+            <h1 className="text-5xl font-extrabold">Master of My Fate</h1>
+            <p className="mt-4 text-lg max-w-xl">A curated blend of streetwear and luxury — crafted with intention for those who define their own path.</p>
+            <div className="mt-6 flex gap-3">
+              <a className="px-6 py-3 bg-white text-black rounded-md text-sm">Shop New</a>
+              <a className="px-6 py-3 border border-white rounded-md text-sm">Explore Collections</a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      {/* Product Grid */}
+      <section className="max-w-7xl mx-auto px-6 py-12">
+        <h2 className="text-2xl font-semibold mb-6">Featured Products</h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {/* Racing Panel Jacket */}
+          <article className="border rounded-lg overflow-hidden bg-white shadow-sm">
+            <img src="https://rh-ude.com/cdn/shop/files/RacingPanelJacket.jpg?v=1700000000" alt="Racing Panel Jacket" className="w-full h-64 object-cover" />
+            <div className="p-4">
+              <h3 className="font-medium">Racing Panel Jacket</h3>
+              <p className="text-sm text-gray-500 mt-1">Color-blocked jacket with embroidered detailing and premium materials.</p>
+              <div className="mt-3 flex items-center justify-between">
+                <div className="font-semibold">$1,100</div>
+                <button className="text-sm px-3 py-1 border rounded">Quick shop</button>
+              </div>
+            </div>
+          </article>
+
+          {/* GP R-Crown Hat */}
+          <article className="border rounded-lg overflow-hidden bg-white shadow-sm">
+            <img src="https://rh-ude.com/cdn/shop/files/GPRCrownHat.jpg?v=1700000000" alt="GP R-Crown Hat" className="w-full h-64 object-cover" />
+            <div className="p-4">
+              <h3 className="font-medium">GP R-Crown Hat</h3>
+              <p className="text-sm text-gray-500 mt-1">Heavyweight structured cap with Rhude 'R' and co-branded Pirelli logos, embroidery throughout.</p>
+              <div className="mt-3 flex items-center justify-between">
+                <div className="font-semibold">$320</div>
+                <button className="text-sm px-3 py-1 border rounded">Quick shop</button>
+              </div>
+            </div>
+          </article>
+
+          {/* Placeholder product 1 */}
+          <article className="border rounded-lg overflow-hidden bg-white shadow-sm">
+            <img src="/images/product-placeholder1.jpg" alt="Maitre Product" className="w-full h-64 object-cover" />
+            <div className="p-4">
+              <h3 className="font-medium">Maitre Core Hoodie</h3>
+              <p className="text-sm text-gray-500 mt-1">Premium heavyweight hoodie with signature embroidery and oversized fit.</p>
+              <div className="mt-3 flex items-center justify-between">
+                <div className="font-semibold">$180</div>
+                <button className="text-sm px-3 py-1 border rounded">Quick shop</button>
+              </div>
+            </div>
+          </article>
+
+          {/* Placeholder product 2 */}
+          <article className="border rounded-lg overflow-hidden bg-white shadow-sm">
+            <img src="/images/product-placeholder2.jpg" alt="Maitre Product" className="w-full h-64 object-cover" />
+            <div className="p-4">
+              <h3 className="font-medium">Maitre Signature Tee</h3>
+              <p className="text-sm text-gray-500 mt-1">Soft organic cotton tee with minimal front branding and back graphic.</p>
+              <div className="mt-3 flex items-center justify-between">
+                <div className="font-semibold">$65</div>
+                <button className="text-sm px-3 py-1 border rounded">Quick shop</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t mt-12">
+        <div className="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 sm:grid-cols-3 gap-8">
+          <div>
+            <div className="font-bold text-lg">MAITRE</div>
+            <p className="text-sm text-gray-600 mt-3">Designed with intention. Worldwide shipping. Sign up for early drops.</p>
+          </div>
+          <div>
+            <div className="font-semibold mb-2">Shop</div>
+            <ul className="text-sm text-gray-600 space-y-1">
+              <li>New Arrivals</li>
+              <li>Men</li>
+              <li>Women</li>
+              <li>Collections</li>
+            </ul>
+          </div>
+          <div>
+            <div className="font-semibold mb-2">Customer</div>
+            <ul className="text-sm text-gray-600 space-y-1">
+              <li>Contact</li>
+              <li>Shipping</li>
+              <li>Returns</li>
+              <li>Gift Cards</li>
+            </ul>
+          </div>
+        </div>
+        <div className="text-center text-xs text-gray-500 py-6">© {new Date().getFullYear()} Maitre. All rights reserved.</div>
+      </footer>
+    </div>
+  );
+}
